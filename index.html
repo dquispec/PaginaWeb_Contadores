@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech Solorzano | Outsourcing Contable y Asesoría Tributaria en Perú</title>
+    <meta name="description" content="Soluciones contables para pymes y emprendedores. Outsourcing, asesoría tributaria y más. ¡Contabilidad clara, negocios seguros!">
+    <meta name="keywords" content="contabilidad en Lima, asesoría tributaria Perú, outsourcing contable para pymes, constitución de empresas, planillas SUNAT">
+    <meta name="author" content="Fintech Solorzano">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='4' y='22' width='7' height='12' fill='%232A5CAA' rx='1.5'/><rect x='14' y='14' width='7' height='20' fill='%232A5CAA' rx='1.5' opacity='.8'/><rect x='24' y='8' width='7' height='26' fill='%232A5CAA' rx='1.5' opacity='.6'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="preloader__box">
+            <svg class="preloader__svg" width="64" height="64" viewBox="0 0 42 42" fill="none">
+                <rect x="4"  y="24" width="8" height="14" fill="#2A5CAA" rx="2" class="bar bar1"/>
+                <rect x="15" y="16" width="8" height="22" fill="#2A5CAA" rx="2" opacity="0.8" class="bar bar2"/>
+                <rect x="26" y="8"  width="8" height="30" fill="#2A5CAA" rx="2" opacity="0.6" class="bar bar3"/>
+                <polyline points="8,24 19,15 30,8" stroke="#7D7D7D" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                <circle cx="30" cy="8" r="3" fill="#7D7D7D"/>
+            </svg>
+            <p class="preloader__name">Fintech Solorzano</p>
+            <div class="preloader__bar"><div class="preloader__fill" id="preloaderFill"></div></div>
+        </div>
+    </div>
+
+    <!-- BARRA DE PROGRESO SCROLL -->
+    <div id="scrollProgress"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#inicio" class="logo">
+                <div class="logo__icon">
+                    <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                        <rect x="4"  y="24" width="8" height="14" fill="#2A5CAA" rx="2"/>
+                        <rect x="15" y="16" width="8" height="22" fill="#2A5CAA" rx="2" opacity="0.8"/>
+                        <rect x="26" y="8"  width="8" height="30" fill="#2A5CAA" rx="2" opacity="0.6"/>
+                        <polyline points="8,24 19,15 30,8" stroke="#7D7D7D" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                        <circle cx="30" cy="8" r="3" fill="#7D7D7D"/>
+                    </svg>
+                </div>
+                <div class="logo__text">
+                    <span class="logo__name">Fintech Solorzano</span>
+                    <span class="logo__slogan">Contabilidad Clara, Negocios Seguros</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#inicio"    class="nav__link active">Inicio</a></li>
+                    <li><a href="#servicios" class="nav__link">Servicios</a></li>
+                    <li><a href="#nosotros"  class="nav__link">Nosotros</a></li>
+                    <li><a href="#regimenes" class="nav__link">Regímenes</a></li>
+                    <li><a href="#contacto"  class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <button class="dark-toggle" id="darkToggle" aria-label="Modo oscuro" title="Cambiar tema">
+                    <i class="fas fa-moon" id="darkIcon"></i>
+                </button>
+                <a href="#contacto" class="btn btn--primary header__btn">
+                    <i class="fas fa-calculator"></i> Cotizar Ahora
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <canvas id="particles"></canvas>
+        <div class="hero__overlay"></div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <span class="hero__badge">
+                    <i class="fas fa-map-marker-alt"></i> Estudio Contable en Perú
+                </span>
+                <h1 class="hero__title">Fintech Solorzano</h1>
+                <p class="hero__subtitle">Contabilidad clara, negocios seguros</p>
+                <p class="hero__desc">Soluciones contables, tributarias y laborales para emprendedores, profesionales independientes y empresas.</p>
+                <div class="hero__btns">
+                    <a href="#contacto" class="btn btn--primary btn--lg magnetic">
+                        <i class="fas fa-paper-plane"></i> Cotizar Ahora
+                    </a>
+                    <a href="#servicios" class="btn btn--ghost btn--lg magnetic">
+                        Ver Servicios <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-num counter" data-target="100" data-suffix="+">0+</span>
+                        <span class="hero__stat-lbl">Clientes satisfechos</span>
+                    </div>
+                    <div class="hero__stat-divider"></div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-num counter" data-target="100" data-suffix="%">0%</span>
+                        <span class="hero__stat-lbl">Cumplimiento SUNAT</span>
+                    </div>
+                    <div class="hero__stat-divider"></div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-num counter" data-target="24" data-prefix="<" data-suffix="h">&lt;24h</span>
+                        <span class="hero__stat-lbl">Tiempo de respuesta</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#porque" class="hero__scroll">
+            <div class="hero__scroll-mouse"><div class="hero__scroll-dot"></div></div>
+        </a>
+    </section>
+
+
+    <!-- ¿POR QUÉ ELEGIRNOS? -->
+    <section class="section why-us" id="porque">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestra diferencia</span>
+                <h2 class="section-title">¿Por qué elegirnos?</h2>
+                <p class="section-sub">Más que un contador, un aliado estratégico para el crecimiento de tu negocio</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card" data-aos="left">
+                    <div class="why-card__icon-wrap"><i class="fas fa-headset"></i></div>
+                    <h3>Atención personalizada</h3>
+                    <p>Cada cliente tiene un asesor dedicado que conoce su negocio a fondo. Sin call centers, sin respuestas genéricas.</p>
+                    <div class="why-card__number">01</div>
+                </div>
+                <div class="why-card why-card--featured" data-aos>
+                    <div class="why-card__icon-wrap"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Respaldo y seguridad</h3>
+                    <p>Más de 5 años asesorando pymes y emprendedores peruanos con cero multas por nuestra gestión.</p>
+                    <div class="why-card__number">02</div>
+                </div>
+                <div class="why-card" data-aos="right">
+                    <div class="why-card__icon-wrap"><i class="fas fa-sack-dollar"></i></div>
+                    <h3>Ahorra tiempo y dinero</h3>
+                    <p>Deléganos la contabilidad y enfócate en vender. Evita multas SUNAT con declaraciones siempre a tiempo.</p>
+                    <div class="why-card__number">03</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SERVICIOS -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Lo que hacemos</span>
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-sub">Soluciones integrales para mantener tus finanzas en orden y cumplir con todas tus obligaciones legales</p>
+            </div>
+            <div class="services__grid">
+                <article class="svc-card" data-aos="left">
+                    <div class="svc-card__head">
+                        <div class="svc-card__icon"><i class="fas fa-chart-bar"></i></div>
+                        <div class="svc-card__num">01</div>
+                    </div>
+                    <h3 class="svc-card__title">Outsourcing Contable</h3>
+                    <p class="svc-card__desc">Gestión, registro y verificación de transacciones contables. Revisión de cuentas, conciliaciones bancarias, declaración de impuestos y emisión de Estados Financieros. Asistencia ante fiscalizaciones de SUNAT.</p>
+                    <a href="#contacto" class="svc-card__cta">Solicitar información <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="svc-card" data-aos>
+                    <div class="svc-card__head">
+                        <div class="svc-card__icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                        <div class="svc-card__num">02</div>
+                    </div>
+                    <h3 class="svc-card__title">Asesoría Tributaria</h3>
+                    <p class="svc-card__desc">Atención permanente de consultas fiscales (IGV, Impuesto a la Renta). Control y gestión de declaraciones juradas. Gestión de créditos fiscales y recuperaciones de impuestos. Elaboración de rentas de cuarta categoría.</p>
+                    <a href="#contacto" class="svc-card__cta">Solicitar información <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="svc-card" data-aos="right">
+                    <div class="svc-card__head">
+                        <div class="svc-card__icon"><i class="fas fa-users"></i></div>
+                        <div class="svc-card__num">03</div>
+                    </div>
+                    <h3 class="svc-card__title">Asesoría Laboral y Planillas</h3>
+                    <p class="svc-card__desc">Cálculo, elaboración y declaración de planillas. Cálculo de beneficios sociales. Elaboración de contratos de trabajo (MINTRA). Declaración y pago de aportes (AFPnet, EsSalud, ONP).</p>
+                    <a href="#contacto" class="svc-card__cta">Solicitar información <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="svc-card" data-aos="left">
+                    <div class="svc-card__head">
+                        <div class="svc-card__icon"><i class="fas fa-building"></i></div>
+                        <div class="svc-card__num">04</div>
+                    </div>
+                    <h3 class="svc-card__title">Constitución de Empresas</h3>
+                    <p class="svc-card__desc">Evaluación del tipo de sociedad (SAC, EIRL, SRL). Búsqueda y reserva de nombre en Registros Públicos. Elaboración de Minuta de Constitución. Obtención de RUC y Clave SOL. Orientación para elección de régimen tributario.</p>
+                    <a href="#contacto" class="svc-card__cta">Solicitar información <i class="fas fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- BANNER CTA -->
+    <div class="cta-banner">
+        <div class="container cta-banner__inner">
+            <div class="cta-banner__text">
+                <h2>¿Listo para ordenar tu contabilidad?</h2>
+                <p>Escríbenos ahora y recibe una asesoría inicial gratuita.</p>
+            </div>
+            <div class="cta-banner__btns">
+                <a href="https://wa.me/51995160976?text=Hola%2C%20quiero%20una%20asesor%C3%ADa%20gratuita"
+                   target="_blank" class="btn btn--wa btn--lg magnetic">
+                    <i class="fab fa-whatsapp"></i> WhatsApp ahora
+                </a>
+                <a href="#contacto" class="btn btn--outline-white btn--lg magnetic">
+                    Formulario de contacto
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- TESTIMONIOS -->
+    <section class="section testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Clientes satisfechos</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                <p class="section-sub">Empresas y emprendedores que confían en Fintech Solorzano</p>
+            </div>
+            <div class="testimonials__wrapper">
+                <div class="testimonials__track" id="testimonialsTrack">
+                    <div class="testi-card active">
+                        <div class="testi-card__stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testi-card__text">"Desde que Fintech Solorzano lleva mi contabilidad, ya no me preocupo por las declaraciones. Todo puntual y sin multas. Lo recomiendo totalmente a cualquier emprendedor."</p>
+                        <div class="testi-card__author">
+                            <div class="testi-card__avatar">MR</div>
+                            <div>
+                                <strong>María Ríos</strong>
+                                <span>Dueña de tienda online · Lima</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div class="testi-card__stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testi-card__text">"Me ayudaron a constituir mi empresa y elegir el régimen tributario correcto. Proceso rápido y sin complicaciones. Ahora llevan toda mi contabilidad y el servicio es excelente."</p>
+                        <div class="testi-card__author">
+                            <div class="testi-card__avatar">CL</div>
+                            <div>
+                                <strong>Carlos Lozano</strong>
+                                <span>Ingeniero independiente · Miraflores</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div class="testi-card__stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testi-card__text">"Tengo una pequeña empresa de 8 personas y la gestión de planillas era un dolor de cabeza. Con Fintech Solorzano todo es puntual, ordenado y sin errores. Vale cada sol."</p>
+                        <div class="testi-card__author">
+                            <div class="testi-card__avatar">AP</div>
+                            <div>
+                                <strong>Ana Pacheco</strong>
+                                <span>Directora de PYME · San Isidro</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div class="testi-card__stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testi-card__text">"Siempre responden rápido cuando tengo dudas sobre impuestos. Me orientaron sobre el MYPE Tributario y eso me generó un ahorro significativo. Muy profesionales."</p>
+                        <div class="testi-card__author">
+                            <div class="testi-card__avatar">JV</div>
+                            <div>
+                                <strong>Jorge Vásquez</strong>
+                                <span>Consultor de marketing · Surco</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonio 5 -->
+                    <div class="testi-card">
+                        <div class="testi-card__stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testi-card__text">"Llevaba años con miedo a SUNAT. Fintech Solorzano me explicó todo con claridad, regularicé mi situación y ahora duermo tranquilo. El servicio es cercano y muy profesional."</p>
+                        <div class="testi-card__author">
+                            <div class="testi-card__avatar">RL</div>
+                            <div>
+                                <strong>Roberto Luna</strong>
+                                <span>Electricista independiente · San Martín de Porres</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonio 6 -->
+                    <div class="testi-card">
+                        <div class="testi-card__stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testi-card__text">"Abrí mi primera empresa con su ayuda. En menos de dos semanas tenía RUC, Clave SOL y estaba facturando. No hubiera podido hacerlo tan rápido sin Fintech Solorzano. ¡100% recomendado!"</p>
+                        <div class="testi-card__author">
+                            <div class="testi-card__avatar">LQ</div>
+                            <div>
+                                <strong>Luciana Quispe</strong>
+                                <span>Diseñadora gráfica · Miraflores</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials__controls">
+                <button class="testi-btn" id="testiPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonials__dots" id="testiDots"></div>
+                <button class="testi-btn" id="testiNext" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- REGÍMENES TRIBUTARIOS -->
+    <section class="section regimenes" id="regimenes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Guía tributaria</span>
+                <h2 class="section-title">¿En qué régimen estás?</h2>
+                <p class="section-sub">Conoce las características de cada régimen tributario en Perú y encuentra el que mejor se adapta a tu negocio</p>
+            </div>
+            <div class="tabs">
+                <div class="tabs__nav">
+                    <button class="tab-btn active" data-tab="rus">RUS</button>
+                    <button class="tab-btn" data-tab="especial">Reg. Especial</button>
+                    <button class="tab-btn" data-tab="mype">MYPE Tributario</button>
+                    <button class="tab-btn" data-tab="general">Reg. General</button>
+                </div>
+                <div class="tabs__content">
+                    <div class="tab-panel active" id="tab-rus">
+                        <div class="tab-panel__grid">
+                            <div class="tab-panel__info">
+                                <h3><i class="fas fa-store"></i> Nuevo RUS</h3>
+                                <p>Ideal para personas naturales con negocios pequeños. Pago fijo mensual sin llevar libros contables.</p>
+                                <ul class="tab-list">
+                                    <li><i class="fas fa-check"></i> Ingresos hasta S/ 96,000 al año</li>
+                                    <li><i class="fas fa-check"></i> Cuota fija: S/ 20 o S/ 50 mensuales</li>
+                                    <li><i class="fas fa-check"></i> No emite facturas, solo boletas</li>
+                                    <li><i class="fas fa-check"></i> No lleva libros contables</li>
+                                    <li><i class="fas fa-times text-red"></i> No puede deducir gastos</li>
+                                </ul>
+                            </div>
+                            <div class="tab-panel__cta">
+                                <div class="tab-panel__ideal">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <h4>Ideal para:</h4>
+                                    <p>Bodegueros, mercados, peluquerías, pequeños negocios de barrio.</p>
+                                </div>
+                                <a href="#contacto" class="btn btn--primary btn--full magnetic">¿Estoy en el régimen correcto? →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-especial">
+                        <div class="tab-panel__grid">
+                            <div class="tab-panel__info">
+                                <h3><i class="fas fa-briefcase"></i> Régimen Especial (RER)</h3>
+                                <p>Para personas naturales y jurídicas con actividades de comercio o industria moderadas.</p>
+                                <ul class="tab-list">
+                                    <li><i class="fas fa-check"></i> Ingresos hasta S/ 525,000 al año</li>
+                                    <li><i class="fas fa-check"></i> Impuesto: 1.5% de ingresos netos mensuales</li>
+                                    <li><i class="fas fa-check"></i> Emite facturas y boletas</li>
+                                    <li><i class="fas fa-check"></i> Solo Registro de Compras y Ventas</li>
+                                    <li><i class="fas fa-times text-red"></i> No actividades de servicios complejas</li>
+                                </ul>
+                            </div>
+                            <div class="tab-panel__cta">
+                                <div class="tab-panel__ideal">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <h4>Ideal para:</h4>
+                                    <p>Comerciantes, importadores, pequeñas tiendas, restaurantes.</p>
+                                </div>
+                                <a href="#contacto" class="btn btn--primary btn--full magnetic">¿Estoy en el régimen correcto? →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-mype">
+                        <div class="tab-panel__grid">
+                            <div class="tab-panel__info">
+                                <h3><i class="fas fa-building-user"></i> MYPE Tributario</h3>
+                                <p>El más recomendado para empresas en crecimiento. Tasas progresivas y beneficios para pymes.</p>
+                                <ul class="tab-list">
+                                    <li><i class="fas fa-check"></i> Ingresos hasta 1,700 UIT al año</li>
+                                    <li><i class="fas fa-check"></i> IR: 10% hasta 15 UIT; 29.5% sobre el exceso</li>
+                                    <li><i class="fas fa-check"></i> Emite todos los comprobantes</li>
+                                    <li><i class="fas fa-check"></i> Deduce gastos del negocio</li>
+                                    <li><i class="fas fa-check"></i> Pago a cuenta reducido (1%)</li>
+                                </ul>
+                            </div>
+                            <div class="tab-panel__cta">
+                                <div class="tab-panel__ideal">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <h4>Ideal para:</h4>
+                                    <p>PYMES, profesionales con empresa, negocios en expansión.</p>
+                                </div>
+                                <a href="#contacto" class="btn btn--primary btn--full magnetic">¿Estoy en el régimen correcto? →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-general">
+                        <div class="tab-panel__grid">
+                            <div class="tab-panel__info">
+                                <h3><i class="fas fa-city"></i> Régimen General</h3>
+                                <p>Sin límite de ingresos. Para empresas consolidadas con operaciones complejas.</p>
+                                <ul class="tab-list">
+                                    <li><i class="fas fa-check"></i> Sin límite de ingresos anuales</li>
+                                    <li><i class="fas fa-check"></i> IR: 29.5% sobre la renta neta</li>
+                                    <li><i class="fas fa-check"></i> Emite todos los comprobantes</li>
+                                    <li><i class="fas fa-check"></i> Deduce todos los gastos necesarios</li>
+                                    <li><i class="fas fa-check"></i> Puede acogerse a convenios internacionales</li>
+                                </ul>
+                            </div>
+                            <div class="tab-panel__cta">
+                                <div class="tab-panel__ideal">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <h4>Ideal para:</h4>
+                                    <p>Empresas grandes, corporaciones, negocios exportadores.</p>
+                                </div>
+                                <a href="#contacto" class="btn btn--primary btn--full magnetic">¿Estoy en el régimen correcto? →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- NOSOTROS -->
+    <section class="section about" id="nosotros">
+        <div class="container about__grid">
+            <div class="about__copy">
+                <span class="section-tag">Conócenos</span>
+                <h2 class="section-title">¿Quiénes somos?</h2>
+                <p class="about__para">Somos un equipo comprometido con brindar soluciones contables, tributarias y laborales de manera eficiente y personalizada. Ayudamos a emprendedores, profesionales independientes y empresas a mantener sus finanzas organizadas y cumplir oportunamente con sus obligaciones legales.</p>
+                <p class="about__para">En <strong>Fintech Solorzano</strong>, combinamos experiencia y tecnología para ofrecerte soluciones contables <strong>personalizadas, eficientes y seguras</strong>. Nuestro equipo está comprometido con el crecimiento de tu negocio.</p>
+                <div class="values" data-stagger>
+                    <div class="value-item">
+                        <div class="value-item__icon"><i class="fas fa-shield-halved"></i></div>
+                        <div><h4>Confianza</h4><p>Manejamos tu información con total discreción y responsabilidad.</p></div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-item__icon"><i class="fas fa-bolt"></i></div>
+                        <div><h4>Eficiencia</h4><p>Procesos optimizados para cumplir plazos y maximizar resultados.</p></div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-item__icon"><i class="fas fa-bullseye"></i></div>
+                        <div><h4>Personalización</h4><p>Soluciones adaptadas a las necesidades específicas de tu negocio.</p></div>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-item__icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div><h4>Actualización constante</h4><p>Al día con normativas SUNAT y cambios tributarios en Perú.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="about__visual" data-stagger>
+                <div class="about-card about-card--blue">
+                    <i class="fas fa-chart-line about-card__icon"></i>
+                    <h3>Tu negocio, nuestra prioridad</h3>
+                    <p>Dedícate a crecer. Nosotros nos encargamos de tu contabilidad.</p>
+                </div>
+                <div class="about-card about-card--light">
+                    <ul class="check-list">
+                        <li><i class="fas fa-check-circle"></i> Cumplimiento tributario garantizado</li>
+                        <li><i class="fas fa-check-circle"></i> Atención personalizada por profesionales</li>
+                        <li><i class="fas fa-check-circle"></i> Respuesta en menos de 24 horas</li>
+                        <li><i class="fas fa-check-circle"></i> Asesoría en régimen tributario ideal</li>
+                        <li><i class="fas fa-check-circle"></i> Sin sorpresas ni costos ocultos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hablemos</span>
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-sub">Cuéntanos sobre tu negocio y te contactaremos en menos de 24 horas</p>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__form-box">
+                    <form class="contact-form" id="contactForm"
+                          action="https://formsubmit.co/contabilidadsolorzano@gmail.com"
+                          method="POST" novalidate>
+                        <input type="hidden" name="_subject"  value="📩 Nuevo contacto desde Fintech Solorzano">
+                        <input type="hidden" name="_captcha"  value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_next"     value="" id="formNext">
+                        <input type="text"   name="_honey"    style="display:none" tabindex="-1" autocomplete="off">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo <span>*</span></label>
+                            <input type="text" id="nombre" name="nombre" placeholder="¿Cómo te llamas?" required>
+                            <span class="form-err" id="err-nombre" role="alert"></span>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="telefono">Teléfono <span>*</span></label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="999 999 999" required>
+                                <span class="form-err" id="err-telefono" role="alert"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="correo">Correo electrónico <span>*</span></label>
+                                <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                                <span class="form-err" id="err-correo" role="alert"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje <span>*</span></label>
+                            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tu negocio y lo que necesitas..." required></textarea>
+                            <span class="form-err" id="err-mensaje" role="alert"></span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full magnetic" id="submitBtn">
+                            <span class="btn__label"><i class="fas fa-paper-plane"></i> Enviar Mensaje</span>
+                            <span class="btn__loading" hidden><i class="fas fa-spinner fa-spin"></i> Enviando...</span>
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess" hidden role="status">
+                        <div class="form-success__icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>¡Mensaje enviado!</h3>
+                        <p>¡Gracias! Tu mensaje ha sido recibido. Te contactaremos en <strong>menos de 24 horas</strong>.</p>
+                        <button class="btn btn--outline" id="resetBtn" type="button"><i class="fas fa-redo"></i> Enviar otro mensaje</button>
+                    </div>
+                </div>
+                <aside class="contact__info" data-stagger>
+                    <div class="contact-item">
+                        <div class="contact-item__icon contact-item__icon--wa"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp / Teléfono</h4>
+                            <a href="https://wa.me/51995160976?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables" target="_blank">+51 995 160 976</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Correo electrónico</h4>
+                            <a href="mailto:contabilidadsolorzano@gmail.com">contabilidadsolorzano@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Horario de atención</h4>
+                            <p>Lunes a Viernes: 9:00 AM – 6:00 PM</p>
+                            <p>Sábado: 9:00 AM – 1:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fas fa-globe"></i></div>
+                        <div><h4>Cobertura</h4><p>Atención a nivel nacional · Perú</p></div>
+                    </div>
+                    <a href="https://wa.me/51995160976?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables"
+                       class="btn btn--wa btn--full magnetic" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+                    </a>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__brand">
+                <a href="#inicio" class="logo logo--white">
+                    <div class="logo__icon">
+                        <svg width="38" height="38" viewBox="0 0 42 42" fill="none">
+                            <rect x="4"  y="24" width="8" height="14" fill="#2A5CAA" rx="2"/>
+                            <rect x="15" y="16" width="8" height="22" fill="#2A5CAA" rx="2" opacity="0.8"/>
+                            <rect x="26" y="8"  width="8" height="30" fill="#2A5CAA" rx="2" opacity="0.6"/>
+                            <polyline points="8,24 19,15 30,8" stroke="rgba(255,255,255,0.6)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                            <circle cx="30" cy="8" r="3" fill="rgba(255,255,255,0.7)"/>
+                        </svg>
+                    </div>
+                    <div class="logo__text">
+                        <span class="logo__name">Fintech Solorzano</span>
+                        <span class="logo__slogan">Contabilidad Clara, Negocios Seguros</span>
+                    </div>
+                </a>
+                <p class="footer__desc">Soluciones contables, tributarias y laborales para emprendedores y empresas en Perú.</p>
+            </div>
+            <nav class="footer__nav">
+                <h4 class="footer__heading">Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#regimenes">Regímenes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="footer__services">
+                <h4 class="footer__heading">Servicios</h4>
+                <ul>
+                    <li><a href="#servicios">Outsourcing Contable</a></li>
+                    <li><a href="#servicios">Asesoría Tributaria</a></li>
+                    <li><a href="#servicios">Asesoría Laboral</a></li>
+                    <li><a href="#servicios">Constitución de Empresas</a></li>
+                </ul>
+            </div>
+            <div class="footer__contact">
+                <h4 class="footer__heading">Contacto</h4>
+                <ul>
+                    <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/51995160976" target="_blank">+51 995 160 976</a></li>
+                    <li><i class="fas fa-envelope"></i><a href="mailto:contabilidadsolorzano@gmail.com">contabilidadsolorzano@gmail.com</a></li>
+                </ul>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer__social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer__social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bar">
+            <div class="container footer__bar__inner">
+                <p>© 2026 Fintech Solorzano. Todos los derechos reservados.</p>
+                <a href="#" class="footer__dev-link">
+                    Diseñado y desarrollado por <strong>Fintech.Web</strong>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/51995160976?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20sus%20servicios%20contables"
+       class="wa-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-float__tip">¿Hablamos por WhatsApp?</span>
+    </a>
+
+    <button class="back-top" id="backTop" aria-label="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
